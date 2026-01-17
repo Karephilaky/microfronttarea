@@ -1,0 +1,18 @@
+.shell {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.microfrontends {
+  display: flex;
+  gap: 20px;
+}
+
+iframe {
+  width: 320px;
+  height: 360px;
+  border: 2px solid #444;
+  border-radius: 12px;
+  background: white;
+  overflow: hidden;
+}
